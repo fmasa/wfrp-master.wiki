@@ -16,11 +16,21 @@ There are now a few extra steps that will make your life easier:
 Since many Characters may have the same set of Skills, Talents, etc. it's useful to define these items just once per Party. This is exactly what Compendium is for. The Compendium is a list of all the Skills, Talents, Spells, Blessings, Miracles, and Traits that you are using in your games.
 To save you time, you can import them from the Official WFRP Rulebook PDF. Apart from the imported items, you can create custom homebrew items or change anything imported from the Rulebook.
 
+Currently supported compendium types:
+
+- Skills
+- Talents
+- Spells
+- Blessings
+- Miracles
+- Traits
+
 You can import the Rulebook Compendium by clicking the Compendium card on the GM Screen and then clicking Import in the top right corner. When you pick the PDF file, you can choose which items you want to import. See the GIF below:
 
 <img src="https://user-images.githubusercontent.com/5658260/188190858-eb06a87d-bd9b-4f0e-93ff-8700f7a4f456.gif" width="300">
 
 > If you don't have a Rulebook PDF, you can buy it from [DriveThruRpg (this is an affiliate link)](https://www.drivethrurpg.com/product/248284/Warhammer-Fantasy-Roleplay-Fourth-Edition-Rulebook?affiliate_id=2708720) or [Official Cubicle 7 store](https://cubicle7games.com/product/warhammer-fantasy-roleplay-rulebook-pdf/).
+
 
 ### Inviting Players
 
