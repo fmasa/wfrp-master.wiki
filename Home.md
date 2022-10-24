@@ -13,3 +13,11 @@
 - [Maintainining a Character](https://github.com/fmasa/wfrp-master/wiki/Maintaining-a-Character)
     - [Creating a Character](https://github.com/fmasa/wfrp-master/wiki/Maintaining-a-Character#creating-a-character)
     - [Creating additional Characters](https://github.com/fmasa/wfrp-master/wiki/Maintaining-a-Character#creating-additional-characters)
+
+## Mechanics
+
+- [Automation](https://github.com/fmasa/wfrp-master/wiki/Automation)
+    - [Automatic Wounds](https://github.com/fmasa/wfrp-master/wiki/Automation#automatic-wounds)
+    - [Effects](https://github.com/fmasa/wfrp-master/wiki/Automation#effects)
+        - [Talents](https://github.com/fmasa/wfrp-master/wiki/Automation#talents)
+        - [Traits](https://github.com/fmasa/wfrp-master/wiki/Automation#traits)
