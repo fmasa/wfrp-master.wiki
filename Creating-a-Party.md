@@ -42,6 +42,6 @@ There are generally two Invitation methods:
 
 You can let the players scan the QR code (either via their phone's QR scanner app, or via WFRP Master itself by clicking `+` button on Parties screen) and they can immediately join the Party.
 
-#### Invitation link
+### Invitation link
 
 You can share the Invitation as a link, that can be opened on Player's device. When they open the link in the browser, they are redirected to the app and can immediately join the Party.
