@@ -1,6 +1,6 @@
 WFRP Master stores all the data in the cloud, so you can access your content on all your devices (when you sign in using Google). This also allows you to share content with your players. In this guide we'll take a look at the basic steps you need to do to fully benefit from the app in your games. 
 
-## Parties
+## What are Parties?
 
 Party is the main building block. All you Player Characters, NPCs, Encounters etc live inside the Parties. Think of the Party as your Campaign.
 
