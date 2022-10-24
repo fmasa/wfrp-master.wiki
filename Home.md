@@ -11,3 +11,5 @@
 ## For Players
 
 - [Maintainining a Character](https://github.com/fmasa/wfrp-master/wiki/Maintaining-a-Character)
+    - [Creating a Character](https://github.com/fmasa/wfrp-master/wiki/Maintaining-a-Character#creating-a-character)
+    - [Creating additional Characters](https://github.com/fmasa/wfrp-master/wiki/Maintaining-a-Character#creating-additional-characters)
