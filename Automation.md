@@ -5,12 +5,11 @@ calculate maximum Wounds from Characters Characteristics, Race (Character of `Cu
 
 When you upgrade Characteristics or Talents, maximum Wounds are automatically recalculated.
 
-
 # Effects
 
 There are several Talents and Traits which affect various Character stats and mechanics.
 All you need to do to benefit from this automation is use the Talent/Trait with the correct name and the effect mentioned below will be applied.
-Names are matched in case insensitive manner, so i.e. effect for Hardy talent is applied when using both `Hardy` or `hardy` etc.  
+Names are matched in case insensitive manner, so i.e. effect for Hardy talent is applied when using both `Hardy` or `hardy` etc. Both manual and [Compendium](https://github.com/fmasa/wfrp-master/wiki/Creating-a-Party#importing-compendium) Talents/Traits are supported.
 
 ## Talents
 
