@@ -11,7 +11,7 @@ There are now a few extra steps that will make your life easier:
 1) Importing Compendium
 2) Inviting Players
 
-### Importing Compendium
+## Importing Compendium
 
 Since many Characters may have the same set of Skills, Talents, etc. it's useful to define these items just once per Party. This is exactly what Compendium is for. The Compendium is a list of all the Skills, Talents, Spells, Blessings, Miracles, and Traits that you are using in your games.
 To save you time, you can import them from the Official WFRP Rulebook PDF. Apart from the imported items, you can create custom homebrew items or change anything imported from the Rulebook.
@@ -32,13 +32,13 @@ You can import the Rulebook Compendium by clicking the Compendium card on the GM
 > If you don't have a Rulebook PDF, you can buy it from [DriveThruRpg (this is an affiliate link)](https://www.drivethrurpg.com/product/248284/Warhammer-Fantasy-Roleplay-Fourth-Edition-Rulebook?affiliate_id=2708720) or [Official Cubicle 7 store](https://cubicle7games.com/product/warhammer-fantasy-roleplay-rulebook-pdf/).
 
 
-### Inviting Players
+## Inviting Players
 
 You can invite the players by clicking Invite in the Players card on the GM Screen. Any user invited this way becomes the Player - they cannot see other players, your Encounters or NPCs. All they can do is create a Character (or several if they need to). GM has full access to these characters the same way Players do.
 
 There are generally two Invitation methods:
 
-#### QR code
+### QR code
 
 You can let the players scan the QR code (either via their phone's QR scanner app, or via WFRP Master itself by clicking `+` button on Parties screen) and they can immediately join the Party.
 
