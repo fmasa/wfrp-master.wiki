@@ -16,17 +16,17 @@ Names are matched in case insensitive manner, so i.e. effect for Hardy talent is
 | Name | Effect |
 | -- | -- |
 | Combat Reflexes | Increases Initiative by 10 per times talent when rolling Initiative Order in Combat |
-| Coolheaded | +5 Will Power |
+| Coolheaded | +5 base Will Power |
 | Hardy| Automatically increases maximum Wounds by `TB` per times taken. (Requires enabled [Automatic Wounds](#automatic-wounds)) |
-| Lightning Reflexes | +5 Agility |
-| Marksman +5 | Ballistic Skill |
-| Nimble Fingered | +5 Dexterity |
-| Savvy | +5 Intelligence |
-| Sharp | `Sharp` | +5 Intelligence |
-| Suave | +5 Fellowship |
-| Very Resilient | +5 Toughness |
-| Very Strong | +5 Strength |
-| Warrior Born | +5 Weapon Skill |
+| Lightning Reflexes | +5 base Agility |
+| Marksman | +5 base Ballistic Skill |
+| Nimble Fingered | +5 base Dexterity |
+| Savvy | +5 base Intelligence |
+| Sharp | +5 base Initiative |
+| Suave | +5 base Fellowship |
+| Very Resilient | +5 base Toughness |
+| Very Strong | +5 base Strength |
+| Warrior Born | +5 base Weapon Skill |
 
 ## Traits
 
