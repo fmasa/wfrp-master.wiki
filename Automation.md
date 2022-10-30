@@ -32,4 +32,4 @@ Names are matched in case insensitive manner, so i.e. effect for Hardy talent is
 
 | Name | Format | Effect |
 | -- | -- | -- |
-| Size | `Size (Tiny)` <br> `Size (Little)` <br> `Size (Small)` <br> `Size (Average)` <br> `Size (Large)` <br> `Size (Enormous)` <br> `Size (Monstrous)` | Overrides default size derived from Character *Race*. Adjusts maximum Wounds when [Automatic Wounds](#automatic-wounds) are enabled.
+| Size | `Size (Tiny)` <br> `Size (Little)` <br> `Size (Small)` <br> `Size (Average)` <br> `Size (Large)` <br> `Size (Enormous)` <br> `Size (Monstrous)` | Overrides default size derived from Character *Race*.<br>Adjusts maximum Wounds when [Automatic Wounds](#automatic-wounds) are enabled.
