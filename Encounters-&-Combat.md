@@ -2,7 +2,6 @@ Encounters are scenes where Player characters can interact with NPCs and Creatur
 
 The most common type of Encounters is combat. So how do you prepare for combat?
 
-
 Consider this example:
 
 You plan an encounter with 4 Skaven Clanrats and Rat Ogre.
@@ -13,3 +12,7 @@ When we want multiple NPCs with the same attributes (such as our 4 Skaven Clanra
 have separate Wounds, Conditions and Advantage**.
 
 When we add all the NPCs, we can start the Combat.
+
+## Group Advantage
+
+WFRP Master supports Group Advantage (Up in Arms) as an alternative Advantage system. This can be enabled in Party Settings.
