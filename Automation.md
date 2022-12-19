@@ -23,6 +23,8 @@ Names are matched in case-insensitive manner, so i.e. effect for Hardy talent is
 | Nimble Fingered | +5 base Dexterity |
 | Savvy | +5 base Intelligence |
 | Sharp | +5 base Initiative |
+| Strong Back | +1 Encumbrance per time taken |
+| Sturdy | +2 maximum Encumbrance per time taken |
 | Suave | +5 base Fellowship |
 | Very Resilient | +5 base Toughness |
 | Very Strong | +5 base Strength |
