@@ -16,21 +16,18 @@ There are now a few extra steps that will make your life easier:
 Since many Characters may have the same set of Skills, Talents, etc. it's useful to define these items just once per Party. This is exactly what Compendium is for. The Compendium is a list of all the Skills, Talents, Spells, Blessings, Miracles, and Traits that you are using in your games.
 To save you time, you can import them from the Official WFRP Rulebook PDF\*. Apart from the imported items, you can create custom homebrew items or change anything imported from the Rulebook.
 
-**Currently supported compendium types:**
+You can import the Rulebook Compendium by clicking the *Compendium* button in *World* tab on the GM Screen and then clicking *Import from Rulebook* in the top right corner actions under the three-dot menu. When you pick the PDF file, you can choose which items you want to import.
 
-- Skills
-- Talents
-- Spells
-- Blessings
-- Miracles
-- Traits
-- Careers
 
-You can import the Rulebook Compendium by clicking the Compendium card on the GM Screen and then clicking Import in the top right corner. When you pick the PDF file, you can choose which items you want to import. See the GIF below:
+**Currently supported imports:**
 
-<img src="https://user-images.githubusercontent.com/5658260/188190858-eb06a87d-bd9b-4f0e-93ff-8700f7a4f456.gif" width="300">
+| Rulebook | Skills | Talents | Spells | Blessings | Miracles | Traits | Careers\* |
+|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| [Core Rulebook](https://www.drivethrurpg.com/product/248284/Warhammer-Fantasy-Roleplay-Fourth-Edition-Rulebook?affiliate_id=2708720) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
+| [Up in Arms](https://www.drivethrurpg.com/product/388107/Warhammer-Fantasy-Roleplay-Up-in-Arms?affiliate_id=2708720) | - | :heavy_check_mark: | - | - | - | - | :heavy_check_mark: |
+| [Winds of Magic](https://www.drivethrurpg.com/product/388109/Warhammer-Fantasy-Roleplay-Winds-of-Magic?affiliate_id=2708720) | - | - | :heavy_check_mark: | - | - | - | :heavy_check_mark: |
 
-> If you don't have a Rulebook PDF, you can buy it from [DriveThruRpg (this is an affiliate link)](https://www.drivethrurpg.com/product/248284/Warhammer-Fantasy-Roleplay-Fourth-Edition-Rulebook?affiliate_id=2708720) or [Official Cubicle 7 store](https://cubicle7games.com/product/warhammer-fantasy-roleplay-rulebook-pdf/).
+> The table contains affiliate links to DriveThruRPG.
 
 \* Careers are currently imported without Characteristics that can be upgraded in each of the Career Levels. This is the limitation of the way these are represented in PDF.
 
