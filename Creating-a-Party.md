@@ -21,7 +21,7 @@ You can import the Rulebook Compendium by clicking the *Compendium* button in *W
 
 **Currently supported imports:**
 
-| Rulebook | Skills | Talents | Spells | Blessings | Miracles | Traits | Careers\* |
+| Rulebook | Skills | Talents | Spells | Blessings | Miracles | Traits | Careers |
 |--|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | [Core Rulebook](https://www.drivethrurpg.com/product/248284/Warhammer-Fantasy-Roleplay-Fourth-Edition-Rulebook?affiliate_id=2708720) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
 | [Up in Arms](https://www.drivethrurpg.com/product/388107/Warhammer-Fantasy-Roleplay-Up-in-Arms?affiliate_id=2708720) | - | :heavy_check_mark: | - | - | - | - | :heavy_check_mark: |
@@ -29,8 +29,6 @@ You can import the Rulebook Compendium by clicking the *Compendium* button in *W
 | [Enemy in Shadows - Companion](https://www.drivethrurpg.com/product/293881/Warhammer-Fantasy-Roleplay-Enemy-in-Shadows-Companion?affiliate_id=2708720) | - | - | :heavy_check_mark: | - | - | - | - |
 
 > The table contains affiliate links to DriveThruRPG.
-
-\* Careers are currently imported without Characteristics that can be upgraded in each of the Career Levels. This is the limitation of the way these are represented in PDF.
 
 
 ## Inviting Players
