@@ -21,3 +21,7 @@
     - [Effects](https://github.com/fmasa/wfrp-master/wiki/Automation#effects)
         - [Talents](https://github.com/fmasa/wfrp-master/wiki/Automation#talents)
         - [Traits](https://github.com/fmasa/wfrp-master/wiki/Automation#traits)
+
+## Miscellaneous
+
+- [Contributions](https://github.com/fmasa/wfrp-master/wiki/Contributions)
