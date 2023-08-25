@@ -21,12 +21,12 @@ You can import the Rulebook Compendium by clicking the *Compendium* button in *W
 
 **Currently supported imports:**
 
-| Rulebook | Skills | Talents | Spells | Blessings | Miracles | Traits | Careers |
-|--|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| [Core Rulebook](https://www.drivethrurpg.com/product/248284/Warhammer-Fantasy-Roleplay-Fourth-Edition-Rulebook?affiliate_id=2708720) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | 
-| [Up in Arms](https://www.drivethrurpg.com/product/388107/Warhammer-Fantasy-Roleplay-Up-in-Arms?affiliate_id=2708720) | - | :heavy_check_mark: | - | - | - | - | :heavy_check_mark: |
-| [Winds of Magic](https://www.drivethrurpg.com/product/388109/Warhammer-Fantasy-Roleplay-Winds-of-Magic?affiliate_id=2708720) | - | - | :heavy_check_mark: | - | - | - | :heavy_check_mark: |
-| [Enemy in Shadows - Companion](https://www.drivethrurpg.com/product/293881/Warhammer-Fantasy-Roleplay-Enemy-in-Shadows-Companion?affiliate_id=2708720) | - | - | :heavy_check_mark: | - | - | - | - |
+| Rulebook | Skills | Talents | Spells | Blessings | Miracles | Traits | Careers | Trappings |
+|--|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| [Core Rulebook](https://www.drivethrurpg.com/product/248284/Warhammer-Fantasy-Roleplay-Fourth-Edition-Rulebook?affiliate_id=2708720) | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| [Up in Arms](https://www.drivethrurpg.com/product/388107/Warhammer-Fantasy-Roleplay-Up-in-Arms?affiliate_id=2708720) | - | :heavy_check_mark: | - | - | - | - | :heavy_check_mark: | :heavy_check_mark: |
+| [Winds of Magic](https://www.drivethrurpg.com/product/388109/Warhammer-Fantasy-Roleplay-Winds-of-Magic?affiliate_id=2708720) | - | - | :heavy_check_mark: | - | - | - | :heavy_check_mark: | - |
+| [Enemy in Shadows - Companion](https://www.drivethrurpg.com/product/293881/Warhammer-Fantasy-Roleplay-Enemy-in-Shadows-Companion?affiliate_id=2708720) | - | - | :heavy_check_mark: | - | - | - | - | - |
 
 > The table contains affiliate links to DriveThruRPG.
 
