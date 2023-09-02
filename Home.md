@@ -25,3 +25,4 @@
 ## Miscellaneous
 
 - [Contributions](https://github.com/fmasa/wfrp-master/wiki/Contributions)
+- [Translations](https://github.com/fmasa/wfrp-master/wiki/Translations)
