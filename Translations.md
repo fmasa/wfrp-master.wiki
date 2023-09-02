@@ -2,6 +2,10 @@ I'm open to adding translations for different languages and I have set up a proc
 
 If you want to contribute a change to translation for an existing language, head to [Weblate](https://hosted.weblate.org/engage/wfrp-master/) and submit your translation change. That's it.
 
+These languages are currently at least partially supported (they may not be available in the app yet though):
+
+[![Translation status](https://hosted.weblate.org/widget/wfrp-master/multi-auto.svg)](https://hosted.weblate.org/engage/wfrp-master/)
+
 ## New languages
 
 The app is still being developed,
