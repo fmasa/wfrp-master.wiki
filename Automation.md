@@ -9,7 +9,7 @@ When you upgrade Characteristics or Talents, maximum Wounds are automatically re
 
 There are several Talents and Traits which affect various Character stats and mechanics.
 All you need to do to benefit from this automation is use the Talent/Trait with the correct name and the effect mentioned below will be applied.
-Names are matched in case-insensitive manner, so i.e. effect for Hardy talent is applied when using both `Hardy` or `hardy` etc. Both manual and [Compendium](https://github.com/fmasa/wfrp-master/wiki/Creating-a-Party#importing-compendium) Talents/Traits are supported.
+Names are matched in case-insensitive manner, so i.e. effect for Hardy talent is applied when using both `Hardy` or `hardy` etc. Both manual and [Compendium](https://github.com/fmasa/wfrp-master/wiki/Creating-a-Party#importing-compendium) Talents/Traits are supported. When using Party language other than English, translated names are taken in effect instead (e.g. `Gagliardo` instead of `Hardy` for Italian).
 
 ## Talents
 
