@@ -21,6 +21,7 @@ Names are matched in case-insensitive manner, so i.e. effect for Hardy talent is
 | Lightning Reflexes | +5 base Agility |
 | Marksman | +5 base Ballistic Skill |
 | Nimble Fingered | +5 base Dexterity |
+| Pure Soul | +1 to maximum Corruption points to roll for mutation |
 | Savvy | +5 base Intelligence |
 | Sharp | +5 base Initiative |
 | Strong Back | +1 maximum Encumbrance per time taken |
