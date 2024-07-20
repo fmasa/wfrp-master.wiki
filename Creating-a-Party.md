@@ -27,7 +27,9 @@ You can import the Rulebook Compendium by clicking the *Compendium* button in *W
 | [Up in Arms](https://www.drivethrurpg.com/product/388107/Warhammer-Fantasy-Roleplay-Up-in-Arms?affiliate_id=2708720) | - | :heavy_check_mark: | - | - | - | - | :heavy_check_mark: | :heavy_check_mark: |
 | [Winds of Magic](https://www.drivethrurpg.com/product/388109/Warhammer-Fantasy-Roleplay-Winds-of-Magic?affiliate_id=2708720) | - | - | :heavy_check_mark: | - | - | - | :heavy_check_mark: | :heavy_check_mark: |
 | [Archives of the Empire - Volume I](https://preview.drivethrurpg.com/en/product/303928/warhammer-fantasy-roleplay-archives-of-the-empire?affiliate_id=2708720) | - | - | - | - | - | - | :heavy_check_mark: | :heavy_check_mark: |
+| [Archives of the Empire - Volume II]( https://www.drivethrurpg.com/en/product/344706/Warhammer-Fantasy-Roleplay-Archives-of-The-Empire-Vol-2?affiliate_id=2708720) | - | - | :heavy_check_mark: | - | - | - | :heavy_check_mark: | :heavy_check_mark: |
 | [Enemy in Shadows - Companion](https://www.drivethrurpg.com/product/293881/Warhammer-Fantasy-Roleplay-Enemy-in-Shadows-Companion?affiliate_id=2708720) | - | - | :heavy_check_mark: | - | - | - | - | - |
+| [Sea of Claws](https://www.drivethrurpg.com/en/product/388101/warhammer-fantasy-roleplay-sea-of-claws?affiliate_id=2708720) | - | :heavy_check_mark: | :heavy_check_mark: | - | :heavy_check_mark: | - | :heavy_check_mark: | - |
 
 > The table contains affiliate links to DriveThruRPG.
 
