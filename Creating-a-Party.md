@@ -14,7 +14,7 @@ There are now a few extra steps that will make your life easier:
 ## Importing Compendium
 
 Since many Characters may have the same set of Skills, Talents, etc. it's useful to define these items just once per Party. This is exactly what Compendium is for. The Compendium is a list of all the Skills, Talents, Spells, Blessings, Miracles, and Traits that you are using in your games.
-To save you time, you can import them from the Official WFRP Rulebook PDF\*. Apart from the imported items, you can create custom homebrew items or change anything imported from the Rulebook.
+To save you time, you can import them from the Official WFRP Rulebook PDF. Apart from the imported items, you can create custom homebrew items or change anything imported from the Rulebook.
 
 You can import the Rulebook Compendium by clicking the *Compendium* button in *World* tab on the GM Screen and then clicking *Import from Rulebook* in the top right corner actions under the three-dot menu. When you pick the PDF file, you can choose which items you want to import.
 
