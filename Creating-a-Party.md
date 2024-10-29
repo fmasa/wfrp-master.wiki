@@ -8,10 +8,10 @@ When you create the Party, you become the Game Master (GM) and you are sent to t
 
 There are now a few extra steps that will make your life easier:
 
-1) Importing Compendium
+1) Importing Compendium from PDF
 2) Inviting Players
 
-## Importing Compendium
+## Importing Compendium from Rulebooks
 
 Since many Characters may have the same set of Skills, Talents, etc. it's useful to define these items just once per Party. This is exactly what Compendium is for. The Compendium is a list of all the Skills, Talents, Spells, Blessings, Miracles, and Traits that you are using in your games.
 To save you time, you can import them from the Official WFRP Rulebook PDF. Apart from the imported items, you can create custom homebrew items or change anything imported from the Rulebook.
