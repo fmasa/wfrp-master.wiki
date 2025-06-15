@@ -35,4 +35,16 @@ Names are matched in case-insensitive manner, so i.e. effect for Hardy talent is
 
 | Name | Format | Effect |
 | -- | -- | -- |
-| Size | `Size (Tiny)` <br> `Size (Little)` <br> `Size (Small)` <br> `Size (Average)` <br> `Size (Large)` <br> `Size (Enormous)` <br> `Size (Monstrous)` | Overrides default size derived from Character *Race*.<br>Adjusts maximum Wounds when [Automatic Wounds](#automatic-wounds) are enabled.
+| Big | `Big` | +10 base Strength, +10 base Toughness, -5 base Agility |
+| Brute | `Brute` | +10 base Strength, +10 base Toughness, -10 base Agility |
+| Clever | `Clever` | +10 base Intelligence, +10 base Initiative |
+| Construct | `Construct` | Replaces `WPB` with `SB` for maximum Wounds calculation  (Requires enabled [Automatic Wounds](#automatic-wounds)) |
+| Cunning | `Cunning` | +10 base Fellowship, +1O base Intelligence, +10 base Initiative |
+| Elite | `Elite` | +20 base Weapon Skill, +2O base Ballistic Skill, +20 base Will Power |
+| Fast | `Fast` | +10 base Agility |
+| Hardy| `Hardy` | Increases maximum Wounds by `TB` per time taken. (Requires enabled [Automatic Wounds](#automatic-wounds)) |
+| Leader | `Leader` | +10 base Fellowship, +10 base Will Power |
+| Tough | `Tough` | +10 base Toughness, +10 base Will Power |
+| Size | `Size (Tiny)` <br> `Size (Little)` <br> `Size (Small)` <br> `Size (Average)` <br> `Size (Large)` <br> `Size (Enormous)` <br> `Size (Monstrous)` | Overrides default size derived from Character *Race*.<br>Adjusts maximum Wounds when [Automatic Wounds](#automatic-wounds) are enabled. |
+| Swarm | `Swarm` | +10 base Weapon Skill <br> Increases maximum Wounds ×5 (Requires enabled [Automatic Wounds](#automatic-wounds)) |
+
